@@ -1,5 +1,3 @@
-import java.util
-import scala.collection.mutable
 import scala.io.Source
 
 @main def Day1Part1(fileName: String): Unit = {
